@@ -1,0 +1,36 @@
+{
+    "name": "@ventex-ai/landing",
+    "version": "0.1.0",
+    "private": true,
+    "description": "VENTEX AI Marketing Website",
+    "scripts": {
+        "dev": "next dev -p 3000",
+        "build": "next build",
+        "start": "next start",
+        "lint": "next lint",
+        "export": "next build && next export"
+    },
+    "dependencies": {
+        "next": "^14.2.18",
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1",
+        "three": "^0.170.0",
+        "@react-three/fiber": "^8.17.10",
+        "@react-three/drei": "^9.117.0",
+        "framer-motion": "^11.11.17",
+        "lucide-react": "^0.454.0",
+        "clsx": "^2.1.1"
+    },
+    "devDependencies": {
+        "@types/node": "^20.10.0",
+        "@types/react": "^18.3.12",
+        "@types/react-dom": "^18.3.1",
+        "@types/three": "^0.169.0",
+        "autoprefixer": "^10.4.20",
+        "eslint": "^8.57.0",
+        "eslint-config-next": "^14.2.18",
+        "postcss": "^8.4.49",
+        "tailwindcss": "^3.4.15",
+        "typescript": "^5.3.3"
+    }
+}

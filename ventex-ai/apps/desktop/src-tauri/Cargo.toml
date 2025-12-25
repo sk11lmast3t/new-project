@@ -1,0 +1,67 @@
+[package]
+name = "ventex-desktop"
+version = "0.1.0"
+description = "VENTEX AI Desktop Application"
+authors = ["VENTEX AI Team"]
+license = "MIT"
+repository = "https://github.com/ventex-ai/ventex-ai"
+edition = "2021"
+
+[lib]
+name = "ventex_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.0", features = [] }
+
+[dependencies]
+tauri = { version = "2.1", features = [
+  "tray-icon",
+  "macos-private-api"
+] }
+tauri-plugin-dialog = "2.0"
+tauri-plugin-fs = "2.0"
+tauri-plugin-os = "2.0"
+tauri-plugin-shell = "2.0"
+tauri-plugin-stronghold = "2.0"
+tauri-plugin-updater = "2.0"
+
+# Core library
+ventex-core = { path = "../../../packages/core" }
+
+# Async
+tokio = { version = "1.40", features = ["full"] }
+
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+reqwest = { version = "0.12", features = ["json"] }
+tokio = { version = "1", features = ["full"] }
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+tracing-appender = "0.2"
+
+# Error handling
+anyhow = "1.0"
+
+# Date/time parsing
+chrono = { version = "0.4", features = ["serde"] }
+
+[dependencies.nvml-wrapper]
+version = "0.9"
+default-features = false
+
+[dependencies.sysinfo]
+version = "0.30"
+default-features = false
+features = ["system"]
+
+[dependencies.reqwest]
+version = "0.12"
+features = ["json", "blocking"]
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]

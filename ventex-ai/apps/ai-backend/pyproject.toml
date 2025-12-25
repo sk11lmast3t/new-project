@@ -1,0 +1,17 @@
+[project]
+name = "ventex-ai-backend"
+version = "0.1.0"
+description = "AI Backend Services for VENTEX AI"
+requires-python = ">=3.10"
+dependencies = [
+    "gradio",
+    "torch",
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "requests",
+    "python-multipart"
+]
+
+[tool.setuptools]
+packages = ["core", "services", "nim_llm", "nim_trellis"]

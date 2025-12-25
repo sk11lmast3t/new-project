@@ -1,0 +1,88 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+.next/
+.nuxt/
+.output/
+out/
+build/
+
+# Tauri
+src-tauri/target/
+*.exe
+*.dmg
+*.AppImage
+*.deb
+*.msi
+
+# Rust
+target/
+Cargo.lock
+*.rlib
+*.dylib
+*.so
+
+# Environment files
+.env
+.env.local
+.env.*.local
+*.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+pnpm-debug.log*
+
+# Cache
+.cache/
+.turbo/
+.eslintcache
+*.tsbuildinfo
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# AI Models (downloaded separately)
+models/*.onnx
+models/*.bin
+models/*.safetensors
+!models/.gitkeep
+
+# Secrets
+*.pem
+*.key
+*.crt
+secrets/
+.secrets/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated content
+generated/
+exports/
